@@ -1,0 +1,10 @@
+server/.env
+server/node_modules/
+.env
+.env.*
+!.env.example
+
+node_modules/
+release/
+*.log
+npm-debug.log*
