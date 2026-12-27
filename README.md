@@ -1,8 +1,12 @@
-# ytopAI
+<p align="center">
+  <img src="icons/icon128.png" alt="ytopAI logo" width="128" height="128">
+</p>
+
+<h1 align="center">ytopAI</h1>
 
 ytopAI adds AI-generated chapter timestamps to YouTube videos without native chapters. Chapters appear in YouTube's chapter panel. It also marks and automatically skips sponsor segments. Sponsor skipping does not require an API key.
 
-Chapters are generated from available YouTube transcripts. The extension opens YouTube’s transcript panel when available and reads its timestamped segments. If the transcript cannot be read, it falls back to timed captions. If both are unavailable, it sends a confirmed public YouTube URL to Gemini 3.5 Flash-Lite for chapter timestamps. Save a Gemini API key to enable this fallback, including when using another provider for captions. The selected AI identifies topic changes using the corresponding timestamps.
+Chapters are generated from available YouTube transcripts. The extension opens YouTube’s transcript panel when available and reads its timestamped segments. If the transcript cannot be read, it falls back to timed captions. If both are unavailable, it sends a confirmed public YouTube URL to selected AI model for chapter timestamps. Save the API key to enable this fallback, including when using another provider for captions.
 
 Generated chapters are cached locally for 24 hours.
 
